@@ -7,18 +7,33 @@ points = {
 }
 
 
+def is_odd(num: int):
+    if num % 2 == 0:
+        return False
+    else:
+        return True
+
+
 while True:
     a = random.randint(10, 90)
+    if is_odd(a):
+        continue
     b = random.randint(10, 90)
+    if is_odd(b):
+        continue
     c = random.randint(10, 25)
+    if is_odd(c):
+        continue
     d = random.randint(10, 25)
+    if is_odd(d):
+        continue
     op = random.choice(('+', '-', '*', '//'))
     if op == '+':
         ans = a + b
-        user = input(f'{a} + {b} = ')
+        user = input(f'🐱{a} + 🐈{b} = ')
     elif op == '-':
         ans = a - b
-        user = input(f'🦄{a} - {b} = ')
+        user = input(f'🦄{a} - 🐴{b} = ')
     elif op == '*':
         ans = c * d
         user = input(f'🐢{c} * {d} = ')
