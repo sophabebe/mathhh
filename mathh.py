@@ -1,5 +1,6 @@
 import random
 
+
 points = {
     "comp": 0,
     "player": 0
