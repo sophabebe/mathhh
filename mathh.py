@@ -6,6 +6,7 @@ points = {
     "player": 0
 }
 
+
 while True:
     a = random.randint(10, 90)
     b = random.randint(10, 90)
