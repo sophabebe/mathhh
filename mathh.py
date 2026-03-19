@@ -44,6 +44,7 @@ while True:
         print('Верно!🎉🎉')
         points["player"] += 1
     else:
-        print('Ты ошибся! Попробуй еще разок😿')
+        print(f'Ты ошибся! Правильный ответ был: {ans}. \n'
+              f'Попробуй еще разок😿')
         points["comp"] += 1
     print(f'Счет: {points["player"]}:{points["comp"]}')
